@@ -1,6 +1,6 @@
 API documentation (Swagger) custom generator feature.
 
-### **Mandatory step**
+## **Mandatory step**
 Before start, you have to add this line to your API project csproj configuration, to use this feature:
 ```xml
 <!-- API.csproj -->
@@ -9,7 +9,7 @@ Before start, you have to add this line to your API project csproj configuration
 </PropertyGroup>
 ```
 
-### **Description**
+## **Description**
 
 This feature makes your comments in the controller shows on the swagger, example:
 ```csharp
@@ -35,7 +35,7 @@ public async Task<IActionResult> Get(int page, int rows, CancellationToken cance
 The messages are displayed like this:
 <img src="https://github.com/enzotlucas/enzotlucas-dotnet-devkit-lib/blob/main/imgs/swagger.png?raw=true" alt="swagger">    
 
-### **Individual use**
+## **Individual use**
 To use only this feature, you need to use these methods:
 ```csharp
 public static WebApplicationBuilder ConfigureServices(this WebApplicationBuilder builder)
