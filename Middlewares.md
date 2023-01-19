@@ -1,7 +1,7 @@
 Custom middlewares that are common on most applications.
-### **Error handler middleware**
+## **Error handler middleware**
 Middleware responsable for handling application exceptions.
-#### **Description**
+### **Description**
 Every error response using this middleware is a *ErrorResponseViewModel* object, as shows bellow:
 ```json
 /* ErrorResponseViewModel */
@@ -28,7 +28,7 @@ The exceptions returns differents HTTP status code:
 - If the exception is a *NotFoundException*, the status code will be 404.
 - If the exception is a *InfrastructureException* or a *Exception*, the status code will be 500.
 
-#### **Individual use**
+### **Individual use**
 To use only this feature, you need to use this method:
 ```csharp
 public static IApplicationBuilder ConfigureApp(this IApplicationBuilder app)
@@ -38,12 +38,12 @@ public static IApplicationBuilder ConfigureApp(this IApplicationBuilder app)
     //Some code...
 }
 ```
-### **Logging middleware**
+## **Logging middleware**
 Middleware responsable for application exceptions.
-#### **Description**
+### **Description**
 This middleware is responsable for tracking every API request and saving logs of it, if is authorized or anonymous. It saves the route, body and user.
 
-#### **Individual use**
+### **Individual use**
 To use only this feature, you need to use this method:
 ```csharp
 public static IApplicationBuilder ConfigureApp(this IApplicationBuilder app)
@@ -54,9 +54,9 @@ public static IApplicationBuilder ConfigureApp(this IApplicationBuilder app)
 }
 ```
 
-### **Correlation id middleware**
+## **Correlation id middleware**
 Middleware responsable for application exceptions.
-#### **Description**
+### **Description**
 The correlation id is important for microservices and error tracking. The id is captured by the HTTP header named *x-correlation-id*, this middleware captures it and, if is not filled, it creates a new correlation id.
 
 The middleware can be used at the API controller using the RequestExtensions, like showns bellow:
@@ -69,7 +69,7 @@ public Task<IActionResult> Get(CancellationToken cancellationToken)
     //Some code...
 }
 ```
-#### **Individual use**
+### **Individual use**
 To use only this feature, you need to use this method:
 ```csharp
 public static IApplicationBuilder ConfigureApp(this IApplicationBuilder app)
