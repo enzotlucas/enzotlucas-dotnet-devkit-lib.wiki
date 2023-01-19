@@ -1,9 +1,9 @@
 Custom API versioning configuration to match with the folder organization of the system.
 
-### **Mandatory step**
+## **Mandatory step**
 To use this feature of the library at full potential, you have to mark you controller with this attributes:
 
-#### **With route version defined:**
+### **With route version defined:**
 ```csharp
 [Route("api/v{version:apiVersion}/restaurants")]
 public class RestaurantsController : ControllerBase
@@ -19,7 +19,7 @@ The version controll is made using this dropdown:
 
 <img src="https://github.com/enzotlucas/enzotlucas-dotnet-devkit-lib/blob/main/imgs/version-control.png?raw=true" alt="api-with-version">    
 
-#### **Without route version defined**
+### **Without route version defined**
 
 ```csharp
 [Route("api/restaurants")] 
@@ -32,7 +32,7 @@ Results:
 
 <img src="https://github.com/enzotlucas/enzotlucas-dotnet-devkit-lib/blob/main/imgs/api-without-version.png?raw=true" alt="api-without-version">    
 
-### **Description** 
+## **Description** 
 With this feature, your api versioning can be visible on the organization of your code, to use it at full potential, you need only these two attributes:
 
 ```csharp
@@ -84,7 +84,7 @@ public class RoutesController : BaseController
 }
 ```
 
-### **Individual use**
+## **Individual use**
 To use only this feature, you need to use this method:
 ```csharp
 public static WebApplicationBuilder ConfigureServices(this WebApplicationBuilder builder)
