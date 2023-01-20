@@ -1,6 +1,6 @@
 Custom logging feature with different providers.
 
-## Mandatory step
+# Mandatory step
 To use different logging providers, you have to use:
 ```csharp
 public static WebApplicationBuilder ConfigureServices(this WebApplicationBuilder builder)
@@ -20,7 +20,7 @@ public static WebApplicationBuilder ConfigureServices(this WebApplicationBuilder
 }
 ```
 
-## Description
+# Description
 With this feature, you can implement the interface *ILoggerManager* in your code, you don't need to use anything else:
 ```csharp
 //Some code...
@@ -67,7 +67,7 @@ public Task<bool> Handle(CreateUserCommand request, CancellationToken cancellati
 }
 ```
 
-## Individual use
+# Individual use
 To use only this feature, you need to use this method:
 ```csharp
 public static WebApplicationBuilder ConfigureServices(this WebApplicationBuilder builder)
