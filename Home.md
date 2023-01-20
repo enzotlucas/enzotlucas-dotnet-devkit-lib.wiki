@@ -1,6 +1,6 @@
 The library that helps you not to repeat code or worry about standard things.
 
-## First steps
+# First steps
 
 To begin using the full library, you have to use thi command:
 ```bash
