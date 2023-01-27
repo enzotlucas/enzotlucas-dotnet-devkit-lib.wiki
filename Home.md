@@ -4,7 +4,7 @@ The library that helps you not to repeat code or worry about standard things.
 
 To begin using the full library, you have to use thi command:
 ```bash
-dotnet add package enzotlucas.DevKit
+dotnet add package enzotlucas.DevKit --prerelease
 ```
 
 After that, to apply the library into your project, you have to add this methods:
